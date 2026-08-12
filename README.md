@@ -125,6 +125,7 @@ It showcases the complete workflow from data preparation to interactive dashboar
 ## 👩‍💻 Author
 
 **Lubna Shireen R.**
+**Student | Data Enthusiast | Learner**
 
 
 
